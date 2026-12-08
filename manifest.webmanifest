@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "মাসের হিসাব — আয় ও খরচ",
+  "short_name": "মাসের হিসাব",
+  "description": "মাসের আয় ও খরচের সহজ হিসাব রাখুন",
+  "lang": "bn",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f6f5f0",
+  "theme_color": "#f6f5f0",
+  "icons": [
+    { "src": "icon.svg", "sizes": "192x192 512x512", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
