@@ -1,9 +1,9 @@
 {
   "id": "./",
-  "name": "মাসের হিসাব — আয় ও খরচ",
-  "short_name": "মাসের হিসাব",
-  "description": "মাসের আয় ও খরচের সহজ হিসাব রাখুন",
-  "lang": "bn",
+  "name": "Monthly Budget — Income & Expenses",
+  "short_name": "Monthly Budget",
+  "description": "An easy way to track monthly income and expenses",
+  "lang": "en",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -11,6 +11,6 @@
   "background_color": "#f6f5f0",
   "theme_color": "#f6f5f0",
   "icons": [
-    { "src": "icon.svg", "sizes": "192x192 512x512", "type": "image/svg+xml", "purpose": "any maskable" }
+    { "src": "sinjini-logo.jpg", "sizes": "600x600", "type": "image/jpeg", "purpose": "any" }
   ]
 }

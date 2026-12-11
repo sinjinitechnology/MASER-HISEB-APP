@@ -1,15 +1,15 @@
-# মাসের হিসাব
+# Monthly Budget — Income & Expenses
 
-এটি একটি static Progressive Web App (PWA)। ফোনে ইনস্টল এবং অন্যের সঙ্গে link share করতে app-টি HTTPS-এ host করতে হবে।
+A static Progressive Web App (PWA) for tracking monthly income and expenses. It can be installed on a phone and shared using its hosted HTTPS link.
 
-## প্রকাশ করা
+## Publish the app
 
-এই folder-এর file-গুলো GitHub repo-র `main` branch-এ push করলে `.github/workflows/deploy.yml` GitHub Pages-এ app publish করবে। Repo Settings → Pages-এ **GitHub Actions** source বেছে নিন। Workflow শেষ হলে repo-র Actions page বা Pages settings-এ HTTPS URL পাবেন; সেই URL ফোনে খুললেই app ব্যবহার করা যাবে। Android Chrome-এ **ইনস্টল** বাটন, অথবা browser menu থেকে **Install app / Add to Home screen** বেছে নিন। iPhone-এ Safari-র Share menu থেকে **Add to Home Screen** চাপুন।
+Push these files to the repository's `main` branch. The GitHub Actions workflow in `.github/workflows/deploy.yml` publishes the app to GitHub Pages. In the repository, open Settings → Pages and select **GitHub Actions** as the source. When the workflow succeeds, open the Pages URL on your phone to use the app. On Android Chrome, tap **Install** or choose **Install app / Add to Home screen** from the browser menu. On iPhone, use Safari's Share menu and choose **Add to Home Screen**.
 
-## অন্যকে পাঠানো
+## Share the app
 
-Publish করা HTTPS URL-টি পাঠান, অথবা app-এর **শেয়ার** বাটন চাপুন। যিনি link খুলবেন, তিনি নিজের ফোনে app install করতে পারবেন।
+Send the published HTTPS URL, or tap **Share** in the app. Anyone who opens the link can install it on their phone.
 
-## হিসাব কোথায় থাকে
+## Where records are stored
 
-প্রতিটি ফোনের হিসাব সেই ফোনের browser-এ আলাদা করে থাকে। Link পাঠালে app পৌঁছায়; আপনার ব্যক্তিগত আয়-খরচের তথ্য অন্যের কাছে যায় না এবং ফোনগুলোর মধ্যে নিজে থেকে sync হয় না। Browser-এর site data মুছে ফেললে সেই browser-এ রাখা হিসাবও মুছে যেতে পারে।
+Records are stored separately in each phone's browser. Sharing the app link does not share personal income or expense data, and records do not sync between phones. Clearing the browser's site data may remove its saved records.
